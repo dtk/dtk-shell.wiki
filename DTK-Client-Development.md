@@ -1,7 +1,4 @@
 
-DEVELOPMENT SETUP - DTK Client
-==============================
-
 Pre-requisites
 ----------------------
 
